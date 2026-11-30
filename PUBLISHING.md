@@ -75,7 +75,7 @@ several directory filters depend on it.
 |---|---|---|
 | Claude Code plugin marketplace | `.claude-plugin/marketplace.json`, `plugins/global-database/` (the plugin itself) | `/plugin marketplace add global-database/mcp-server` |
 | Cursor plugin marketplace | `.cursor-plugin/plugin.json`, `mcp.json` | Submitted through Cursor's marketplace form. |
-| Gemini CLI extension | `gemini-extension.json` | `gemini extensions install <repo url>` |
+| Gemini CLI extension | `gemini-extension.json` | `gemini extensions install <repo url>`. Gallery ([geminicli.com/extensions](https://geminicli.com/extensions/)) crawls public repos with the `gemini-cli-extension` topic daily; topic added 2026-11-30, listing pending the crawler's validation. |
 | Generic MCP config | `.mcp.json`, `mcp.json` | Read by Claude Code, Cursor and most clients. |
 | Smithery | `smithery.yaml` (server repo) | Listed as `global-database`. |
 | Microsoft Copilot Studio | `copilot-studio-instructions.md` | Connector setup lives in the server repo. |

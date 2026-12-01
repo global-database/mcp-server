@@ -126,6 +126,7 @@ Each row below was checked against the live site on that date, not inferred.
 | [AgenticSkills](https://agenticskills.io/submit?type=mcp) | **Submitted 2026-12-01** — Databases & Data, contact office@globaldatabase.com; they open a review issue on their side. |
 | [MCP Server Hub](https://mcpserverhub.com/submit) | **Submitted 2026-12-01** (Tally form): "We'll review and display your MCP Server later." Contact office@globaldatabase.com; declined their paid promotion. |
 | [MCP Atlas](https://mcpatlas.dev/submit) | **Broken form**: posts to a Formspree placeholder (`/f/xformid`) that returns 404, so nothing is saved. Retry later or use their About/Contact page. |
+| [Google Connected Apps](https://developers.google.com/connected-apps/mcp) (Gemini app + Search) | **Interest form sent 2026-12-01** — Server-Side MCP, Business & CRM, public endpoint. Preview waitlist; Google contacts only selected partners. If selected: Connected Console registration and a domain token at `/.well-known/google-connected-apps`. |
 | [ClaudePluginHub](https://www.claudepluginhub.com/tools/submit-plugin) | **Not submitted**: queueing a repo needs a sign-in. The repo has `.claude-plugin/`, so their GitHub crawler may index it without one; not found there on 2026-12-01. |
 | Account-gated: AIBase MCP, MCP Server Space, MCP Bundles, HOL Plugins | **Not submitted**: each requires signing in. |
 | Docker MCP Catalog | PR to `docker/mcp-registry`; remote servers are accepted. Not attempted. |

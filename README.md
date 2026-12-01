@@ -238,6 +238,7 @@ Submitted, waiting on review (2026-11-26 – 2026-12-01):
 | [Kilo Marketplace](https://github.com/Kilo-Org/kilo-marketplace) | [PR #900](https://github.com/Kilo-Org/kilo-marketplace/pull/900) |
 | [MCP.Directory](https://mcp.directory/) | submit form, 2026-12-01 |
 | [MCPServers.org](https://mcpservers.org/) | submit form, 2026-12-01 |
+| [MCP Server Hub](https://mcpserverhub.com/) | submit form, 2026-12-01 |
 | [MCP Pub](https://mcp.pub/) | submit form, 2026-12-01 |
 | [AgenticSkills](https://agenticskills.io/mcp) | submit form, 2026-12-01 |
 | [Agentic Card](https://www.agentic-card.com/) | submit API, 2026-11-26 |

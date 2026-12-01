@@ -124,7 +124,7 @@ Each row below was checked against the live site on that date, not inferred.
 | [ToolHive Registry](https://github.com/stacklok/toolhive-catalog) | **Not eligible**: open-source servers only; this server's implementation is proprietary. |
 | [MCP Pub](https://mcp.pub/submit/) | **Submitted 2026-12-01** — "queued for editorial review", contact office@globaldatabase.com. |
 | [AgenticSkills](https://agenticskills.io/submit?type=mcp) | **Submitted 2026-12-01** — Databases & Data, contact office@globaldatabase.com; they open a review issue on their side. |
-| [MCP Server Hub](https://mcpserverhub.com/submit) | **Filled, not sent** (Tally form): blocked on a reCAPTCHA a person has to tick. |
+| [MCP Server Hub](https://mcpserverhub.com/submit) | **Submitted 2026-12-01** (Tally form): "We'll review and display your MCP Server later." Contact office@globaldatabase.com; declined their paid promotion. |
 | [MCP Atlas](https://mcpatlas.dev/submit) | **Broken form**: posts to a Formspree placeholder (`/f/xformid`) that returns 404, so nothing is saved. Retry later or use their About/Contact page. |
 | Account-gated: AIBase MCP, MCP Server Space, MCP Bundles, HOL Plugins | **Not submitted**: each requires signing in. |
 | Docker MCP Catalog | PR to `docker/mcp-registry`; remote servers are accepted. Not attempted. |

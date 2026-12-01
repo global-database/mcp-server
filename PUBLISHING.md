@@ -118,11 +118,14 @@ Each row below was checked against the live site on that date, not inferred.
 | [MCP Server Spot](https://www.mcpserverspot.com/servers/global-database) | **Listed 2026-12-01**, form, category Business, Official. |
 | [Launch MCP](https://launchmcp.co/mcp/servers/global-database/mcp-server) | **Already listed** — found via their `/check` API on 2026-12-01; nothing submitted. |
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | **Already listed** under Data Analysis & BI (found 2026-12-01). |
-| [MCPServers.org](https://mcpservers.org/submit) | **Not submitted**: free form needs a contact email. |
+| [MCPServers.org](https://mcpservers.org/submit) | **Submitted 2026-12-01**, free queue (review within 2 weeks), Finance, remote + OAuth, registry name `com.globaldatabase/mcp`, contact office@globaldatabase.com. |
 | [LobeHub MCP](https://lobehub.com/mcp) | **Not submitted**: needs a LobeHub sign-in (GitHub/Google). |
 | [MCP Market](https://mcpmarket.com/submit) | **Paid only for remote servers — $69** one-time. Spend decision. |
 | [ToolHive Registry](https://github.com/stacklok/toolhive-catalog) | **Not eligible**: open-source servers only; this server's implementation is proprietary. |
-| Email-gated forms: MCP Atlas, MCP Pub, MCP Server Hub, AgenticSkills | **Not submitted**: each requires a contact email. |
+| [MCP Pub](https://mcp.pub/submit/) | **Submitted 2026-12-01** — "queued for editorial review", contact office@globaldatabase.com. |
+| [AgenticSkills](https://agenticskills.io/submit?type=mcp) | **Submitted 2026-12-01** — Databases & Data, contact office@globaldatabase.com; they open a review issue on their side. |
+| [MCP Server Hub](https://mcpserverhub.com/submit) | **Filled, not sent** (Tally form): blocked on a reCAPTCHA a person has to tick. |
+| [MCP Atlas](https://mcpatlas.dev/submit) | **Broken form**: posts to a Formspree placeholder (`/f/xformid`) that returns 404, so nothing is saved. Retry later or use their About/Contact page. |
 | Account-gated: AIBase MCP, MCP Server Space, MCP Bundles, HOL Plugins | **Not submitted**: each requires signing in. |
 | Docker MCP Catalog | PR to `docker/mcp-registry`; remote servers are accepted. Not attempted. |
 | Perplexity — curated connector catalog | **No self-serve submission exists.** Confirmed 2026-09-11 against the Help Center and two open threads on `community.perplexity.ai` asking the same question with no official answer beyond "use the custom connector." The custom-connector route (per-user, self-serve, already live) is documented in `README.md`. Curated-catalog entries seen in the wild (Semrush, PitchBook "Essential Partner", Canary Data) are negotiated business partnerships, not technical submissions — contact is `partnerships@perplexity.ai`. Not attempted. |

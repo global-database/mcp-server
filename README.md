@@ -237,6 +237,9 @@ Submitted, waiting on review (2026-11-26 – 2026-12-01):
 | [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [PR #1715](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1715) |
 | [Kilo Marketplace](https://github.com/Kilo-Org/kilo-marketplace) | [PR #900](https://github.com/Kilo-Org/kilo-marketplace/pull/900) |
 | [MCP.Directory](https://mcp.directory/) | submit form, 2026-12-01 |
+| [MCPServers.org](https://mcpservers.org/) | submit form, 2026-12-01 |
+| [MCP Pub](https://mcp.pub/) | submit form, 2026-12-01 |
+| [AgenticSkills](https://agenticskills.io/mcp) | submit form, 2026-12-01 |
 | [Agentic Card](https://www.agentic-card.com/) | submit API, 2026-11-26 |
 | [Gemini CLI Extensions](https://geminicli.com/extensions/) | `gemini-cli-extension` topic on this repo, 2026-11-30 |
 

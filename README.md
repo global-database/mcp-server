@@ -251,6 +251,8 @@ Submitted, waiting on review (2026-11-26 – 2026-12-03):
 | [awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists) (collabnix) | [PR #524](https://github.com/collabnix/awesome-mcp-lists/pull/524) |
 | [Swarmnest](https://swarmnest.ai/) | submit form, 2026-12-03 |
 | [Docker MCP Catalog](https://github.com/docker/mcp-registry) | [PR #5074](https://github.com/docker/mcp-registry/pull/5074) |
+| [HOL awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) | [PR #853](https://github.com/hashgraph-online/awesome-codex-plugins/pull/853), scan passed |
+| [awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins) (Composio) | [PR #909](https://github.com/composio-community/awesome-claude-plugins/pull/909) |
 | [awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions) (Piebald) | [PR #194](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/194) |
 | MCP Server Finder, Langdock, PickAPlugin | email, 2026-12-03 |
 | [ClaudePluginHub](https://www.claudepluginhub.com/) | marketplace submitted, 2026-12-03 |

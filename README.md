@@ -226,6 +226,7 @@ Verified 2026-12-03.
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | [Data Analysis & BI](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/data-analysis--business-intelligence.md) |
 | [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [`@toolsdk-remote/global-database`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/data-platforms/global-database.json) |
 | [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | `projects.yaml`, data-platforms ([PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923)) — shows in their README after the next scheduled rebuild |
+| [Awesome MCP Servers](https://github.com/Sagargupta16/awesome-mcp-servers) (Sagargupta16) | Finance ([PR #698](https://github.com/Sagargupta16/awesome-mcp-servers/pull/698), merged 2026-12-03) — also on [their website](https://sagargupta.online/awesome-mcp-servers/?q=Global%20Database) |
 
 Submitted, waiting on review (2026-11-26 – 2026-12-03):
 
@@ -244,10 +245,11 @@ Submitted, waiting on review (2026-11-26 – 2026-12-03):
 | [Agentic Card](https://www.agentic-card.com/) | submit API, 2026-11-26 |
 | [Gemini CLI Extensions](https://geminicli.com/extensions/) | `gemini-cli-extension` topic on this repo, 2026-11-30 |
 | [GitHub MCP gallery](https://github.com/mcp) | [onboarding request](https://github.com/github/github-mcp-server/discussions/1257#discussioncomment-20113751) |
-| [awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) (Sagargupta16) | [PR #698](https://github.com/Sagargupta16/awesome-mcp-servers/pull/698) |
 | [awesome-remote-mcp-servers](https://github.com/sylviangth/awesome-remote-mcp-servers) (sylviangth) | [PR #562](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/562) |
 | [awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists) (collabnix) | [PR #524](https://github.com/collabnix/awesome-mcp-lists/pull/524) |
 | [Swarmnest](https://swarmnest.ai/) | submit form, 2026-12-03 |
+| [awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions) (Piebald) | [PR #194](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/194) |
+| MCP Server Finder, Langdock, PickAPlugin | email, 2026-12-03 |
 
 Also installable without a directory:
 

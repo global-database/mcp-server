@@ -1,6 +1,6 @@
 # Global Database MCP Server
 
-**Verified company data for AI agents: company search and verification, KYB, financials, people and prospecting, sourced from 400+ official company registries.**
+**Verified company data for AI agents: company search and verification, KYB and beneficial ownership, financials, people and prospecting, sourced from 400+ official company registries.**
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.globaldatabase%2Fmcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=com.globaldatabase)
 [![mcptry](https://mcptry.com/badge/com.globaldatabase/mcp)](https://mcptry.com/servers/com.globaldatabase/mcp)
@@ -298,6 +298,8 @@ Tool calls run against your Global Database account.
 | `kyb_financial` | Detailed financial statements across multiple years. |
 | `kyb_officers_search` | Reverse officer lookup by a person's name, across jurisdictions. |
 | `kyb_shareholders_search` | Reverse shareholder lookup by holder name, across jurisdictions. |
+| `kyb_ubo` | Ultimate beneficial owners: the natural persons who ultimately own or control a company, traced through every corporate layer. Can start an external ownership report, which uses credits. |
+| `kyb_ubo_job_status` | Follow a UBO job started by `kyb_ubo`. Free. |
 
 **People and contacts**
 

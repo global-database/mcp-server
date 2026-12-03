@@ -4,6 +4,7 @@
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=global-database&config=%7B%22type%22%3A%20%22http%22%2C%22url%22%3A%20%22https%3A%2F%2Fmcp.globaldatabase.com%2Fmcp%22%7D)
 [![Smithery](https://img.shields.io/badge/Smithery-global--database-7c3aed)](https://smithery.ai/servers/global-database)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.globaldatabase%2Fmcp-1f6feb)](https://registry.modelcontextprotocol.io)
+[![mcptry](https://mcptry.com/badge/com.globaldatabase/mcp)](https://mcptry.com/servers/com.globaldatabase/mcp)
 
 Remote [MCP](https://modelcontextprotocol.io/) server that gives LLM agents access to
 [Global Database](https://globaldatabase.com/): company profiles, financials, ownership,
@@ -226,6 +227,7 @@ Verified 2026-12-03.
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | [Data Analysis & BI](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/data-analysis--business-intelligence.md) |
 | [LobeHub](https://lobehub.com/mcp) | [`global-database-mcp-server`](https://lobehub.com/mcp/global-database-mcp-server) |
 | [AllMCPs](https://allmcps.com/) | [`global-database`](https://allmcps.com/mcp/global-database) |
+| [mcptry](https://mcptry.com/) | [`com.globaldatabase/mcp`](https://mcptry.com/servers/com.globaldatabase/mcp) — claimed, health-checked every 30 min |
 | [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [`@toolsdk-remote/global-database`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/data-platforms/global-database.json) |
 | [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | `projects.yaml`, data-platforms ([PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923)) — shows in their README after the next scheduled rebuild |
 | [Awesome MCP Servers](https://github.com/Sagargupta16/awesome-mcp-servers) (Sagargupta16) | Finance ([PR #698](https://github.com/Sagargupta16/awesome-mcp-servers/pull/698), merged 2026-12-03) — also on [their website](https://sagargupta.online/awesome-mcp-servers/?q=Global%20Database) |

@@ -208,18 +208,41 @@ marketplace instead of being wired up by hand. Each plugin bundles:
 
 ## Where it is listed
 
-Verified 2026-09-01.
+Verified 2026-12-03.
 
 | Directory | Entry |
 |---|---|
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | [`com.globaldatabase/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=globaldatabase) — published from [`server.json`](server.json) |
 | [Claude Connectors Directory](https://claude.ai/directory) | [`global-database`](https://claude.ai/directory/global-database) — Community tier |
-| [Claude Plugin Directory](https://claude.com/plugins) | `global-database` — **submitted 2026-09-01, pending review**. Ships the MCP server plus three skills |
+| [Claude Plugin Directory](https://claude.com/plugins) | `global-database` — **in review**. Ships the MCP server plus three skills |
 | [OpenAI ChatGPT](https://chatgpt.com/) | [Global Database](https://chatgpt.com/plugins/plugin_asdk_app_696f807d21a481918a1ed1f43d719ce9) — Apps SDK app |
 | [Smithery](https://smithery.ai/servers/global-database) | [`global-database`](https://smithery.ai/servers/global-database) |
 | [Glama](https://glama.ai/mcp/servers) | [`com.globaldatabase/mcp`](https://glama.ai/mcp/connectors/com.globaldatabase/mcp) |
 | [Cursor Directory](https://cursor.directory/) | [`mcp-global-database-3`](https://cursor.directory/plugins/mcp-global-database-3) |
 | [mcptop.com](https://mcptop.com/) | [`openai-global-database`](https://mcptop.com/server/openai-global-database) — third-party leaderboard |
+| [Microsoft Marketplace](https://marketplace.microsoft.com/) | [Global Database for Copilot Studio](https://marketplace.microsoft.com/en-us/product/WA200012567) — certified MCP connector |
+| [Launch MCP](https://launchmcp.co/) | [`global-database/mcp-server`](https://launchmcp.co/mcp/servers/global-database/mcp-server) |
+| [MCP Server Spot](https://www.mcpserverspot.com/) | [`global-database`](https://www.mcpserverspot.com/servers/global-database) |
+| [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | [Data Analysis & BI](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/data-analysis--business-intelligence.md) |
+| [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [`@toolsdk-remote/global-database`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/data-platforms/global-database.json) |
+| [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | `projects.yaml`, data-platforms ([PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923)) — shows in their README after the next scheduled rebuild |
+
+Submitted, waiting on review (2026-11-26 – 2026-12-03):
+
+| Directory | Submission |
+|---|---|
+| [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) (punkpeye) | [PR #6057](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/6057) |
+| [awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) (jaw9c) | [PR #2865](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/2865) |
+| [mcpHQ awesome-mcp-servers](https://mcphq.org) | [PR #1165](https://github.com/mcpHQ/awesome-mcp-servers/pull/1165) |
+| [Awesome MCP List](https://github.com/MobinX/awesome-mcp-list) | [PR #1610](https://github.com/MobinX/awesome-mcp-list/pull/1610) |
+| [Kilo Marketplace](https://github.com/Kilo-Org/kilo-marketplace) | [PR #900](https://github.com/Kilo-Org/kilo-marketplace/pull/900) |
+| [MCP.Directory](https://mcp.directory/) | submit form, 2026-12-01 |
+| [MCPServers.org](https://mcpservers.org/) | submit form, 2026-12-01 |
+| [MCP Server Hub](https://mcpserverhub.com/) | submit form, 2026-12-01 |
+| [MCP Pub](https://mcp.pub/) | submit form, 2026-12-01 |
+| [AgenticSkills](https://agenticskills.io/mcp) | submit form, 2026-12-01 |
+| [Agentic Card](https://www.agentic-card.com/) | submit API, 2026-11-26 |
+| [Gemini CLI Extensions](https://geminicli.com/extensions/) | `gemini-cli-extension` topic on this repo, 2026-11-30 |
 
 Also installable without a directory:
 
@@ -233,8 +256,7 @@ Not listed: PulseMCP (their submissions are paused), mcp.so, and the VS Code / G
 gallery — that last one is a curated catalogue of a few hundred servers and is **not** an
 ingest of the Official MCP Registry, so publishing there does not reach it. Also not
 pursued: Perplexity's curated connector catalog (no self-serve submission exists — only the
-custom-connector route above) and Microsoft's MCP server certification for Copilot Studio (a
-real Partner Center pipeline, unlike Perplexity's — see `PUBLISHING.md`).
+custom-connector route above).
 
 Maintainer notes — publishing, DNS verification and the remaining directories:
 [`PUBLISHING.md`](PUBLISHING.md).

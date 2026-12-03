@@ -187,7 +187,7 @@ Use the **Add to Kiro** button above, or add this to `.kiro/settings/mcp.json` (
 <details>
 <summary><strong>Gemini CLI</strong></summary>
 
-Install the extension from this repository:
+Install the extension from this repository (adds the server and the three skills):
 
 ```bash
 gemini extensions install https://github.com/global-database/mcp-server
@@ -211,7 +211,15 @@ Or add the server to `settings.json`:
 <details>
 <summary><strong>Google Antigravity</strong></summary>
 
-Add the server to your MCP configuration (Antigravity uses `serverUrl`):
+This repository is an Antigravity plugin (the MCP server plus three skills). Clone it and
+install it:
+
+```bash
+git clone https://github.com/global-database/mcp-server
+agy plugin install ./mcp-server
+```
+
+Or add only the server to your MCP configuration (Antigravity uses `serverUrl`):
 
 ```json
 {
@@ -379,6 +387,7 @@ The server is also packaged as a plugin with three skills:
 | Cursor plugin | [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) |
 | Codex plugin | [`codex/`](codex/) |
 | Gemini CLI extension | [`gemini-extension.json`](gemini-extension.json) |
+| Antigravity plugin | [`plugin.json`](plugin.json), [`mcp_config.json`](mcp_config.json) |
 
 ## Where it is available
 

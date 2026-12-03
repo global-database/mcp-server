@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "global-database": {
+      "serverUrl": "https://mcp.globaldatabase.com/mcp"
+    }
+  }
+}

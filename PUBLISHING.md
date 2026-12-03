@@ -36,14 +36,17 @@ selector, which the registry does not read. Keep `key.pem` out of this repo.
 ```bash
 brew install mcp-publisher   # or the release tarball
 
-PRIVATE_KEY="$(openssl pkey -in key.pem -noout -text | grep -A3 "priv:" | tail -n +2 | tr -d ' :\n')"
+# 32-byte Ed25519 seed as hex (the -text/grep variant can pick up the "pub:" line)
+PRIVATE_KEY="$(openssl pkey -in key.pem -outform DER | tail -c 32 | xxd -p -c 64 | tr -d '\n')"
 mcp-publisher login dns --domain globaldatabase.com --private-key "${PRIVATE_KEY}"
 mcp-publisher publish
 ```
 
 CI does the same on a version tag — [`.github/workflows/publish-mcp.yml`](.github/workflows/publish-mcp.yml).
 It expects the private key in the `MCP_PRIVATE_KEY` secret of a protected
-`mcp-registry-publish` environment. Each publish needs a new `version`; the workflow takes
+`mcp-registry-publish` environment. Set it with the same hex encoding:
+`openssl pkey -in key.pem -outform DER | tail -c 32 | xxd -p -c 64 | tr -d '\n' | gh secret set MCP_PRIVATE_KEY --repo global-database/mcp-server --env mcp-registry-publish`.
+v0.2.1 was published this way on 2026-12-03 (tag `v0.2.1`). Each publish needs a new `version`; the workflow takes
 it from the tag.
 
 Verify:

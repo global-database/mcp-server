@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers the distribution metadata, skills and documentation in this
-repository only. The hosted Global Database MCP server at
-https://mcp.globaldatabase.com and the Global Database API are proprietary and
-governed by https://mcp.globaldatabase.com/static/terms.html.

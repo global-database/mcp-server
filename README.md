@@ -224,6 +224,7 @@ Verified 2026-12-03.
 | [Launch MCP](https://launchmcp.co/) | [`global-database/mcp-server`](https://launchmcp.co/mcp/servers/global-database/mcp-server) |
 | [MCP Server Spot](https://www.mcpserverspot.com/) | [`global-database`](https://www.mcpserverspot.com/servers/global-database) |
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | [Data Analysis & BI](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/data-analysis--business-intelligence.md) |
+| [LobeHub](https://lobehub.com/mcp) | [`global-database-mcp-server`](https://lobehub.com/mcp/global-database-mcp-server) |
 | [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [`@toolsdk-remote/global-database`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/data-platforms/global-database.json) |
 | [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | `projects.yaml`, data-platforms ([PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923)) — shows in their README after the next scheduled rebuild |
 

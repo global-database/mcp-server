@@ -11,8 +11,8 @@ digital insights, people search and contact enrichment, prospecting, and KYB/com
 lookups against official government registries.
 
 Hosted at **`https://mcp.globaldatabase.com/mcp`** (Streamable HTTP). Nothing to install
-or run — you connect to it and sign in with your Global Database API key through the
-browser.
+or run — you connect to it and sign in with your Global Database account in the
+browser (or create a free one there).
 
 ## Install
 
@@ -139,11 +139,11 @@ Add a custom connector pointing at `https://mcp.globaldatabase.com/mcp`.
 ## Authentication
 
 OAuth 2.1 with PKCE and Dynamic Client Registration — the client registers itself, so there
-is nothing to configure. On first connect your browser opens a Global Database login page
-where you paste your API key; the key is held in the access-token claims server-side and is
-never passed as a tool argument.
-
-Get an API key at [globaldatabase.com](https://globaldatabase.com/).
+is nothing to configure. On first connect your browser opens a Global Database sign-in page:
+sign in with your Global Database account, or use "Create a free account". A consent screen
+then shows which account is being connected and which client is asking, with Authorize and
+Deny. No page asks you to paste an API key; the key is fetched server-to-server after
+sign-in, held in the access-token claims and never passed as a tool argument.
 
 ## Tools
 

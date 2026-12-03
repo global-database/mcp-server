@@ -248,6 +248,8 @@ Submitted, waiting on review (2026-11-26 – 2026-12-03):
 | [awesome-remote-mcp-servers](https://github.com/sylviangth/awesome-remote-mcp-servers) (sylviangth) | [PR #562](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/562) |
 | [awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists) (collabnix) | [PR #524](https://github.com/collabnix/awesome-mcp-lists/pull/524) |
 | [Swarmnest](https://swarmnest.ai/) | submit form, 2026-12-03 |
+| [ClaudePluginHub](https://www.claudepluginhub.com/) | marketplace submitted, 2026-12-03 |
+| [Gemini CLI extensions list](https://github.com/Piebald-AI/awesome-gemini-cli-extensions) (Piebald) | [PR #194](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/194) |
 
 Also installable without a directory:
 

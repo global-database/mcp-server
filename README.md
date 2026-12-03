@@ -1,25 +1,110 @@
-# Global Database — MCP Server
+# Global Database MCP Server
 
+**Verified company data for AI agents: company search and verification, KYB, financials, people and prospecting, sourced from 400+ official company registries.**
+
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.globaldatabase%2Fmcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=com.globaldatabase)
+[![mcptry](https://mcptry.com/badge/com.globaldatabase/mcp)](https://mcptry.com/servers/com.globaldatabase/mcp)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+<br>
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=global-database&config=eyJ0eXBlIjogImh0dHAiLCAidXJsIjogImh0dHBzOi8vbWNwLmdsb2JhbGRhdGFiYXNlLmNvbS9tY3AifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=global-database&config=%7B%22type%22%3A%20%22http%22%2C%22url%22%3A%20%22https%3A%2F%2Fmcp.globaldatabase.com%2Fmcp%22%7D)
-[![Smithery](https://img.shields.io/badge/Smithery-global--database-7c3aed)](https://smithery.ai/servers/global-database)
-[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.globaldatabase%2Fmcp-1f6feb)](https://registry.modelcontextprotocol.io)
-[![mcptry](https://mcptry.com/badge/com.globaldatabase/mcp)](https://mcptry.com/servers/com.globaldatabase/mcp)
 
-Remote [MCP](https://modelcontextprotocol.io/) server that gives LLM agents access to
-[Global Database](https://globaldatabase.com/): company profiles, financials, ownership,
-digital insights, people search and contact enrichment, prospecting, and KYB/compliance
-lookups against official government registries.
+The [Global Database](https://globaldatabase.com/) MCP server connects Claude, ChatGPT,
+Microsoft Copilot, Cursor, VS Code, Gemini and any other [Model Context Protocol](https://modelcontextprotocol.io/)
+client to company data that traces back to official government registries. It is a hosted
+service: there is nothing to install or run, and you sign in with your Global Database
+account (or create a free one) the first time you connect.
 
-Hosted at **`https://mcp.globaldatabase.com/mcp`** (Streamable HTTP). Nothing to install
-or run — you connect to it and sign in with your Global Database account in the
-browser (or create a free one there).
+| | |
+|---|---|
+| **Endpoint** | `https://mcp.globaldatabase.com/mcp` |
+| **Transport** | Streamable HTTP |
+| **Authentication** | OAuth 2.1 with PKCE and Dynamic Client Registration |
+| **Registry name** | `com.globaldatabase/mcp` |
 
-## Install
+## Contents
 
-### Cursor
+- [What you can do](#what-you-can-do)
+- [Quick start](#quick-start)
+- [Install by client](#install-by-client)
+- [Authentication and security](#authentication-and-security)
+- [Tools](#tools)
+- [Resources and prompts](#resources-and-prompts)
+- [Plugins and skills](#plugins-and-skills)
+- [Where it is available](#where-it-is-available)
+- [Support](#support)
+- [About this repository](#about-this-repository)
 
-Add to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (per project):
+## What you can do
+
+Ask in plain language; the agent picks the tools.
+
+| Use case | Example prompt |
+|---|---|
+| Company due diligence | *"Run a due diligence check on Tesco PLC: registry details, officers, shareholders and the last three years of financials."* |
+| Company snapshot | *"Give me a quick snapshot of the company behind ocado.com."* |
+| KYB / compliance | *"Verify this supplier in the official registry and list its directors and shareholders."* |
+| Ownership | *"Show the corporate group structure of this company."* |
+| Reverse lookups | *"Which companies list this person as an officer, across jurisdictions?"* |
+| Prospecting | *"Build a list of software companies in Germany with 50–200 employees."* |
+| People and contacts | *"Find the finance leadership at this company and enrich their contact details."* |
+
+## Quick start
+
+Most clients only need the URL:
+
+```text
+https://mcp.globaldatabase.com/mcp
+```
+
+Add it as a remote (HTTP) MCP server, connect, and complete the browser sign-in. The
+client discovers the tools from the server; nothing else goes in the config.
+
+## Install by client
+
+Configuration keys differ between clients (`mcpServers` vs `servers`, `url` vs `httpUrl` vs
+`serverUrl`). A config copied into the wrong client usually loads without an error and
+connects to nothing, so use the block for your client.
+
+<details>
+<summary><strong>Claude (claude.ai, Claude Desktop)</strong></summary>
+
+Open [Global Database in the Claude directory](https://claude.ai/directory/global-database)
+and add it, or go to **Settings → Connectors → Add custom connector** and enter
+`https://mcp.globaldatabase.com/mcp`.
+
+</details>
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+```bash
+claude mcp add --transport http global-database https://mcp.globaldatabase.com/mcp
+```
+
+Or install the plugin, which adds the server and three skills
+(see [Plugins and skills](#plugins-and-skills)):
+
+```text
+/plugin marketplace add global-database/mcp-server
+/plugin install global-database@global-database
+```
+
+</details>
+
+<details>
+<summary><strong>ChatGPT</strong></summary>
+
+Open the [Global Database app](https://chatgpt.com/plugins/plugin_asdk_app_696f807d21a481918a1ed1f43d719ce9)
+in the ChatGPT app directory and connect it.
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong></summary>
+
+Use the **Add to Cursor** button above, or add this to `~/.cursor/mcp.json` (global) or
+`.cursor/mcp.json` (per project):
 
 ```json
 {
@@ -32,31 +117,19 @@ Add to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (per project):
 }
 ```
 
-### Claude Code
+</details>
 
-```bash
-claude mcp add --transport http global-database https://mcp.globaldatabase.com/mcp
-```
+<details>
+<summary><strong>VS Code (GitHub Copilot)</strong></summary>
 
-Or install the plugin, which adds the server **and** three skills (`company-due-diligence`,
-`company-snapshot`, `prospect-list`):
-
-```
-/plugin marketplace add global-database/mcp-server
-/plugin install global-database@global-database
-```
-
-### VS Code (GitHub Copilot)
-
-Use the **Install server** badge above, or add it from the terminal:
+Use the **Install in VS Code** button above, or run:
 
 ```bash
 code --add-mcp '{"name":"global-database","type":"http","url":"https://mcp.globaldatabase.com/mcp"}'
 ```
 
-To commit it for a whole repository instead, put this in `.vscode/mcp.json` — the copy in
-this repo is exactly that file, so cloning it and opening the folder in VS Code offers the
-server without any further setup:
+To share it with a repository, commit `.vscode/mcp.json` (this repo contains exactly that
+file). Note the top-level key is **`servers`**, not `mcpServers`:
 
 ```json
 {
@@ -69,26 +142,39 @@ server without any further setup:
 }
 ```
 
-Note the key is **`servers`**, not `mcpServers`. VS Code differs from Claude Code and Cursor
-here, the same way Gemini CLI expects `httpUrl` and Antigravity expects `serverUrl` for the
-identical endpoint. Copying the wrong file between clients produces a config that loads
-without error and connects to nothing.
+For a user-level setup, run **MCP: Open User Configuration** from the Command Palette.
+(`~/.copilot/mcp-config.json` belongs to the separate GitHub Copilot CLI, which expects
+`mcpServers`.)
 
-A user-level equivalent exists too — run **MCP: Open User Configuration** from the Command
-Palette (it lives under the VS Code user profile, not `~/.copilot/mcp-config.json` — that
-path belongs to the separate GitHub Copilot CLI and expects `mcpServers`, not `servers`).
+</details>
 
-Signing in is a browser OAuth flow on first use; there is nothing to paste into the config.
+<details>
+<summary><strong>Microsoft Copilot Studio</strong></summary>
 
-### Gemini CLI
+Available as a certified connector:
+[Global Database for Copilot Studio](https://marketplace.microsoft.com/en-us/product/WA200012567).
 
-Install the bundled extension straight from this repo:
+To add it manually: in your agent go to **Tools → Add a tool → Model Context Protocol → New
+MCP server**, enter `https://mcp.globaldatabase.com/mcp` and choose **OAuth 2.0** with
+dynamic discovery. Leave **Scope** empty; the server publishes no scopes and a non-empty
+value makes the token request fail.
+
+Copilot Studio does not pass the server's MCP `instructions` to the agent. After connecting,
+paste [`copilot-studio-instructions.md`](copilot-studio-instructions.md) into **Agent →
+Overview → Instructions**.
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong></summary>
+
+Install the extension from this repository:
 
 ```bash
 gemini extensions install https://github.com/global-database/mcp-server
 ```
 
-Or add the server to `settings.json` by hand:
+Or add the server to `settings.json`:
 
 ```json
 {
@@ -101,10 +187,30 @@ Or add the server to `settings.json` by hand:
 }
 ```
 
-### Perplexity
+</details>
 
-Requires a paid plan (custom connectors are a Pro/Enterprise feature). In **Settings →
-Connectors → + Custom connector → Remote**, enter:
+<details>
+<summary><strong>Google Antigravity</strong></summary>
+
+Add the server to your MCP configuration (Antigravity uses `serverUrl`):
+
+```json
+{
+  "mcpServers": {
+    "global-database": {
+      "serverUrl": "https://mcp.globaldatabase.com/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Perplexity</strong></summary>
+
+Custom connectors require a Pro or Enterprise plan. In **Settings → Connectors → Custom
+connector → Remote**, enter:
 
 | Field | Value |
 |---|---|
@@ -113,180 +219,180 @@ Connectors → + Custom connector → Remote**, enter:
 | Authentication | OAuth |
 | Transport | Streamable HTTP |
 
-Then open the connector card to run the OAuth sign-in.
+Then open the connector card to sign in.
 
-### Grok
+</details>
 
-At [grok.com/connectors](https://grok.com/connectors) → **New Connector → Custom**, enter the
-MCP server URL `https://mcp.globaldatabase.com/mcp` and complete the OAuth sign-in. Grok
-discovers the tools from the live endpoint.
+<details>
+<summary><strong>Grok</strong></summary>
 
-### Microsoft Copilot Studio
+At [grok.com/connectors](https://grok.com/connectors), choose **New Connector → Custom**,
+enter `https://mcp.globaldatabase.com/mcp` and complete the sign-in.
 
-In your agent → **Tools → Add a tool → Model Context Protocol → New MCP server**, enter the
-server URL `https://mcp.globaldatabase.com/mcp` and pick **OAuth 2.0** with dynamic
-registration / discovery. Leave **Scope empty** — the server publishes no scopes, and a
-non-empty one fails the token request.
+</details>
 
-Copilot Studio ignores the MCP `instructions` field, so the agent starts without the routing
-rules every other client receives. Paste
-[`copilot-studio-instructions.md`](copilot-studio-instructions.md) into **Agent → Overview →
-Instructions** after the connection is created.
+<details>
+<summary><strong>Zapier and n8n</strong></summary>
 
-### Claude.ai / other MCP clients
+- **Zapier:** use the [Global Database app](https://zapier.com/apps/global-database/integrations),
+  or add `https://mcp.globaldatabase.com/mcp` as a custom MCP connection.
+- **n8n:** install the community node
+  [`n8n-nodes-globaldatabase`](https://www.npmjs.com/package/n8n-nodes-globaldatabase)
+  from **Settings → Community Nodes**.
 
-Add a custom connector pointing at `https://mcp.globaldatabase.com/mcp`.
+</details>
 
-## Authentication
+<details>
+<summary><strong>Other MCP clients</strong></summary>
 
-OAuth 2.1 with PKCE and Dynamic Client Registration — the client registers itself, so there
-is nothing to configure. On first connect your browser opens a Global Database sign-in page:
-sign in with your Global Database account, or use "Create a free account". A consent screen
-then shows which account is being connected and which client is asking, with Authorize and
-Deny. No page asks you to paste an API key; the key is fetched server-to-server after
-sign-in, held in the access-token claims and never passed as a tool argument.
+Any client that supports remote MCP servers with OAuth works: add
+`https://mcp.globaldatabase.com/mcp` as a Streamable HTTP server and sign in when prompted.
+
+</details>
+
+## Authentication and security
+
+- **OAuth 2.1 with PKCE and Dynamic Client Registration.** The client registers itself;
+  there are no client IDs or secrets to configure.
+- **Account sign-in, no API keys.** On first connect a browser window opens a Global
+  Database sign-in page. Sign in with your account or choose **Create a free account**.
+- **Explicit consent.** A consent screen shows which account is being connected and which
+  client is asking, with **Authorize** and **Deny**.
+- **Credentials stay server-side.** The API key is fetched server-to-server after sign-in,
+  held in the access-token claims and never passed as a tool argument or shown to the model.
+
+To report a vulnerability, see [`SECURITY.md`](SECURITY.md).
+[Privacy policy](https://mcp.globaldatabase.com/static/privacy.html) ·
+[Terms](https://mcp.globaldatabase.com/static/terms.html)
 
 ## Tools
 
-| Tool | What it does |
+Tool calls run against your Global Database account.
+
+**Company lookup**
+
+| Tool | Description |
 |---|---|
-| `check_api_key` | Verify the API connection and return current user info. |
 | `get_company_by_website` | Look up a company by website URL or domain. |
 | `get_company_by_linkedin` | Look up a company by LinkedIn URL or public ID. |
-| `get_company_by_identifiers` | Look up a company by name, registration number, VAT, ticker, website, email, or LinkedIn. |
+| `get_company_by_identifiers` | Look up a company by name, registration number, VAT, ticker, website, email or LinkedIn. |
 | `get_company_details` | Full company profile by `company_id`. |
-| `get_company_financials` | Balance sheet, ratios, and key metrics per year. |
+| `get_digital_insights` | Web traffic, rankings, traffic sources, WHOIS and technologies. |
+
+**Financials and ownership**
+
+| Tool | Description |
+|---|---|
+| `get_company_financials` | Balance sheet, ratios and key metrics per year. |
 | `get_company_ownership` | Shareholders and corporate group structure. |
-| `get_digital_insights` | Web traffic, rankings, traffic sources, WHOIS, technologies. |
-| `search_employees` | Find the people at a company, or people by name, role, department, or seniority. |
-| `get_employee_details` | Full profile for one person from a `search_employees` row. |
-| `find_people_by_domain` | Find people at companies given by web domain, via the contact-enrichment providers. |
-| `enrich_employee_contacts` | Find and enrich one named employee/contact — email, phone, socials. |
-| `get_nomenclature` | Lookup values for use with prospecting filters. |
-| `prospecting` | Search and filter companies by country, industry, size, revenue, and more. |
-| `kyb_search` | Search official government registries for KYB/compliance checks. |
+
+**KYB: official registry data**
+
+| Tool | Description |
+|---|---|
+| `kyb_search` | Search official government registries for KYB and compliance checks. |
 | `kyb_company_details` | Official registry details for a company. |
-| `kyb_officers` | Directors, secretaries, and officers from the official registry. |
+| `kyb_officers` | Directors, secretaries and other officers. |
 | `kyb_shareholders` | Shareholders from the official registry. |
-| `kyb_shareholders_search` | Reverse shareholder lookup by holder name, across jurisdictions. |
 | `kyb_group_structure` | Corporate group structure from the official registry. |
 | `kyb_financial` | Detailed financial statements across multiple years. |
-| `kyb_officers_search` | Reverse officer lookup by person's name, across jurisdictions. |
+| `kyb_officers_search` | Reverse officer lookup by a person's name, across jurisdictions. |
+| `kyb_shareholders_search` | Reverse shareholder lookup by holder name, across jurisdictions. |
+
+**People and contacts**
+
+| Tool | Description |
+|---|---|
+| `search_employees` | Find people at a company, or people by name, role, department or seniority. |
+| `get_employee_details` | Full profile for one person from a `search_employees` result. |
+| `find_people_by_domain` | Find people at companies given by web domain. |
+| `enrich_employee_contacts` | Find and enrich one named contact: email, phone, social profiles. |
+
+**Prospecting**
+
+| Tool | Description |
+|---|---|
+| `prospecting` | Search and filter companies by country, industry, size, revenue and more. |
+| `get_nomenclature` | Lookup values for the prospecting filters. |
+
+**Account**
+
+| Tool | Description |
+|---|---|
+| `check_api_key` | Verify the connection and return the current account. |
 
 ## Resources and prompts
 
-Beyond tools, the server exposes MCP resources so a client can load reference data once per
-conversation instead of spending a tool call (and credits) on it:
+The server exposes reference data as MCP resources, so a client can load it once per
+conversation instead of spending a tool call on it:
 
 | Resource | Contents |
 |---|---|
-| `gdb://nomenclature/country` | Country list for the `prospecting` location filter. |
-| `gdb://nomenclature/kyb-countries` | Country list for `kyb_search`. |
+| `gdb://nomenclature/country` | Countries for the `prospecting` location filter. |
+| `gdb://nomenclature/kyb-countries` | Countries for `kyb_search`. |
 | `gdb://nomenclature/company-status` | Company status values for `prospecting`. |
-| `gdb://nomenclature/department` | Department ids for `search_employees`. |
-| `gdb://nomenclature/seniority` | Seniority ids for `search_employees`. |
-| `gdb://docs/prospecting-filters` | Full prospecting filter catalog — field names and value formats. |
-| `gdb://docs/intent-glossary` | Keyword → tool glossary for routing a request. |
+| `gdb://nomenclature/department` | Department IDs for `search_employees`. |
+| `gdb://nomenclature/seniority` | Seniority IDs for `search_employees`. |
+| `gdb://docs/prospecting-filters` | Prospecting filter catalog: field names and value formats. |
+| `gdb://docs/intent-glossary` | Keyword-to-tool glossary for routing a request. |
 
-Larger, hierarchical nomenclatures (NACE, ISIC, SIC, industry focus, region) stay behind the
-`get_nomenclature` tool and its `search` parameter.
+Larger hierarchical nomenclatures (NACE, ISIC, SIC, industry focus, region) are served by
+the `get_nomenclature` tool and its `search` parameter.
 
-Prompts shipped with the server: `company_research`, `due_diligence`, `lead_generation`,
-`competitor_analysis`, `market_research`.
+Prompts: `company_research`, `due_diligence`, `lead_generation`, `competitor_analysis`,
+`market_research`.
 
-## Plugins and skill
+## Plugins and skills
 
-The same contents ship as a plugin for both Cursor (`.cursor-plugin/plugin.json`) and
-Claude Code (`.claude-plugin/marketplace.json`), so the server can be installed from a
-marketplace instead of being wired up by hand. Each plugin bundles:
+The server is also packaged as a plugin with three skills:
 
-- the remote MCP server above (all tools), and
-- three skills: **`company-due-diligence`** walks the agent through a structured KYB
-  review — resolve the entity, then pull registry details, officers, shareholders,
-  group structure and financials into one dossier; **`company-snapshot`** gives a fast
-  one-screen profile instead of the full dossier; **`prospect-list`** builds a target
-  account list from firmographic filters, optionally enriched with contacts.
-
-## Where it is listed
-
-Verified 2026-12-03.
-
-| Directory | Entry |
+| Skill | What it does |
 |---|---|
-| [Official MCP Registry](https://registry.modelcontextprotocol.io) | [`com.globaldatabase/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=globaldatabase) — published from [`server.json`](server.json) |
-| [Claude Connectors Directory](https://claude.ai/directory) | [`global-database`](https://claude.ai/directory/global-database) — Community tier |
-| [Claude Plugin Directory](https://claude.com/plugins) | `global-database` — **in review**. Ships the MCP server plus three skills |
-| [OpenAI ChatGPT](https://chatgpt.com/) | [Global Database](https://chatgpt.com/plugins/plugin_asdk_app_696f807d21a481918a1ed1f43d719ce9) — Apps SDK app |
-| [Smithery](https://smithery.ai/servers/global-database) | [`global-database`](https://smithery.ai/servers/global-database) |
-| [Glama](https://glama.ai/mcp/servers) | [`com.globaldatabase/mcp`](https://glama.ai/mcp/connectors/com.globaldatabase/mcp) |
-| [Cursor Directory](https://cursor.directory/) | [`mcp-global-database-3`](https://cursor.directory/plugins/mcp-global-database-3) |
-| [mcptop.com](https://mcptop.com/) | [`openai-global-database`](https://mcptop.com/server/openai-global-database) — third-party leaderboard |
-| [Microsoft Marketplace](https://marketplace.microsoft.com/) | [Global Database for Copilot Studio](https://marketplace.microsoft.com/en-us/product/WA200012567) — certified MCP connector |
-| [Launch MCP](https://launchmcp.co/) | [`global-database/mcp-server`](https://launchmcp.co/mcp/servers/global-database/mcp-server) |
-| [MCP Server Spot](https://www.mcpserverspot.com/) | [`global-database`](https://www.mcpserverspot.com/servers/global-database) |
-| [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | [Data Analysis & BI](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/data-analysis--business-intelligence.md) |
-| [LobeHub](https://lobehub.com/mcp) | [`global-database-mcp-server`](https://lobehub.com/mcp/global-database-mcp-server) |
-| [AllMCPs](https://allmcps.com/) | [`global-database`](https://allmcps.com/mcp/global-database) |
-| [mcptry](https://mcptry.com/) | [`com.globaldatabase/mcp`](https://mcptry.com/servers/com.globaldatabase/mcp) — claimed, health-checked every 30 min |
-| [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [`@toolsdk-remote/global-database`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/data-platforms/global-database.json) |
-| [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | `projects.yaml`, data-platforms ([PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923)) — shows in their README after the next scheduled rebuild |
-| [Awesome MCP Servers](https://github.com/Sagargupta16/awesome-mcp-servers) (Sagargupta16) | Finance ([PR #698](https://github.com/Sagargupta16/awesome-mcp-servers/pull/698), merged 2026-12-03) — also on [their website](https://sagargupta.online/awesome-mcp-servers/?q=Global%20Database) |
+| `company-due-diligence` | Structured KYB review: resolve the entity, then combine registry details, officers, shareholders, group structure and financials into one dossier. |
+| `company-snapshot` | One-screen company profile. |
+| `prospect-list` | Target account list from firmographic filters, optionally enriched with contacts. |
 
-Submitted, waiting on review (2026-11-26 – 2026-12-03):
-
-| Directory | Submission |
+| Package | Location |
 |---|---|
-| [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) (punkpeye) | [PR #6057](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/6057) |
-| [awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) (jaw9c) | [PR #2865](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/2865) |
-| [mcpHQ awesome-mcp-servers](https://mcphq.org) | [PR #1165](https://github.com/mcpHQ/awesome-mcp-servers/pull/1165) |
-| [Awesome MCP List](https://github.com/MobinX/awesome-mcp-list) | [PR #1610](https://github.com/MobinX/awesome-mcp-list/pull/1610) |
-| [Kilo Marketplace](https://github.com/Kilo-Org/kilo-marketplace) | [PR #900](https://github.com/Kilo-Org/kilo-marketplace/pull/900) |
-| [MCP.Directory](https://mcp.directory/) | submit form, 2026-12-01 |
-| [MCPServers.org](https://mcpservers.org/) | submit form, 2026-12-01 |
-| [MCP Server Hub](https://mcpserverhub.com/) | submit form, 2026-12-01 |
-| [MCP Pub](https://mcp.pub/) | submit form, 2026-12-01 |
-| [AgenticSkills](https://agenticskills.io/mcp) | submit form, 2026-12-01 |
-| [Agentic Card](https://www.agentic-card.com/) | submit API, 2026-11-26 |
-| [Gemini CLI Extensions](https://geminicli.com/extensions/) | `gemini-cli-extension` topic on this repo, 2026-11-30 |
-| [GitHub MCP gallery](https://github.com/mcp) | [onboarding request](https://github.com/github/github-mcp-server/discussions/1257#discussioncomment-20113751) |
-| [awesome-remote-mcp-servers](https://github.com/sylviangth/awesome-remote-mcp-servers) (sylviangth) | [PR #562](https://github.com/sylviangth/awesome-remote-mcp-servers/pull/562) |
-| [awesome-mcp-lists](https://github.com/collabnix/awesome-mcp-lists) (collabnix) | [PR #524](https://github.com/collabnix/awesome-mcp-lists/pull/524) |
-| [Swarmnest](https://swarmnest.ai/) | submit form, 2026-12-03 |
-| [Docker MCP Catalog](https://github.com/docker/mcp-registry) | [PR #5074](https://github.com/docker/mcp-registry/pull/5074) |
-| [HOL awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) | [PR #853](https://github.com/hashgraph-online/awesome-codex-plugins/pull/853), scan passed |
-| [awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins) (Composio) | [PR #909](https://github.com/composio-community/awesome-claude-plugins/pull/909) |
-| [awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions) (Piebald) | [PR #194](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/194) |
-| MCP Server Finder, Langdock, PickAPlugin | email, 2026-12-03 |
-| [ClaudePluginHub](https://www.claudepluginhub.com/) | marketplace submitted, 2026-12-03 |
+| Claude Code plugin | [`plugins/global-database`](plugins/global-database), marketplace in [`.claude-plugin/`](.claude-plugin/) |
+| Cursor plugin | [`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json) |
+| Codex plugin | [`codex/`](codex/) |
+| Gemini CLI extension | [`gemini-extension.json`](gemini-extension.json) |
 
-Also installable without a directory:
+## Where it is available
 
-| Channel | How |
+| Directory | Listing |
 |---|---|
-| Claude Code plugins | `/plugin marketplace add global-database/mcp-server` |
-| Antigravity CLI | `agy plugin install` against this repo |
-| Gemini Enterprise | admin registers it as a custom MCP connection per tenant |
+| Official MCP Registry | [`com.globaldatabase/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=com.globaldatabase) |
+| Claude connectors directory | [Global Database](https://claude.ai/directory/global-database) |
+| ChatGPT app directory | [Global Database](https://chatgpt.com/plugins/plugin_asdk_app_696f807d21a481918a1ed1f43d719ce9) |
+| Microsoft Marketplace | [Global Database for Copilot Studio](https://marketplace.microsoft.com/en-us/product/WA200012567) (certified connector) |
+| Zapier | [Global Database](https://zapier.com/apps/global-database/integrations) |
+| Cursor Directory | [Global Database](https://cursor.directory/plugins/mcp-global-database-3) |
+| Smithery | [global-database](https://smithery.ai/servers/global-database) |
+| Glama | [com.globaldatabase/mcp](https://glama.ai/mcp/connectors/com.globaldatabase/mcp) |
+| LobeHub | [global-database-mcp-server](https://lobehub.com/mcp/global-database-mcp-server) |
+| mcptry | [com.globaldatabase/mcp](https://mcptry.com/servers/com.globaldatabase/mcp) |
 
-Not listed: PulseMCP (their submissions are paused), mcp.so, and the VS Code / GitHub MCP
-gallery — that last one is a curated catalogue of a few hundred servers and is **not** an
-ingest of the Official MCP Registry, so publishing there does not reach it. Also not
-pursued: Perplexity's curated connector catalog (no self-serve submission exists — only the
-custom-connector route above).
+The full list, including pending submissions, is maintained in [`PUBLISHING.md`](PUBLISHING.md).
 
-Maintainer notes — publishing, DNS verification and the remaining directories:
-[`PUBLISHING.md`](PUBLISHING.md).
+## Support
 
-## Links
-
-- [Homepage](https://mcp.globaldatabase.com)
-- [Smithery listing](https://smithery.ai/servers/global-database)
-- [Privacy policy](https://mcp.globaldatabase.com/static/privacy.html)
-- [Terms](https://mcp.globaldatabase.com/static/terms.html)
+- Product and account questions: [globaldatabase.com/contact-us](https://globaldatabase.com/contact-us)
+- Partnerships and directory listings: [office@globaldatabase.com](mailto:office@globaldatabase.com)
+- Security reports: [`SECURITY.md`](SECURITY.md)
 
 ## About this repository
 
-Distribution metadata only (`server.json`, `.mcp.json`, `plugin.json`,
-`.claude-plugin/`, `.cursor-plugin/`, `gemini-extension.json`) so MCP directories and
-clients can discover the hosted server, plus the client-side extras that ship with it — the
-three skills and the Copilot Studio instruction block. MIT covers this
-metadata; the server implementation and the Global Database API are not open source.
+This repository holds the public distribution files for the hosted server: the registry
+manifest (`server.json`), client configs (`.mcp.json`, `mcp.json`, `.vscode/mcp.json`),
+plugin packages for Claude Code, Cursor, Codex and Gemini CLI, the skills, and the Copilot
+Studio instructions. The server implementation and the Global Database API are not open
+source.
+
+Maintainers: publishing, registry authentication and directory status are documented in
+[`PUBLISHING.md`](PUBLISHING.md).
+
+## License
+
+The contents of this repository are released under the [MIT License](LICENSE).

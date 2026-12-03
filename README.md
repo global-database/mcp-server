@@ -250,6 +250,7 @@ Submitted, waiting on review (2026-11-26 – 2026-12-03):
 | [Swarmnest](https://swarmnest.ai/) | submit form, 2026-12-03 |
 | [awesome-gemini-cli-extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions) (Piebald) | [PR #194](https://github.com/Piebald-AI/awesome-gemini-cli-extensions/pull/194) |
 | MCP Server Finder, Langdock, PickAPlugin | email, 2026-12-03 |
+| [ClaudePluginHub](https://www.claudepluginhub.com/) | marketplace submitted, 2026-12-03 |
 
 Also installable without a directory:
 

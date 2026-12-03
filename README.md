@@ -208,7 +208,7 @@ marketplace instead of being wired up by hand. Each plugin bundles:
 
 ## Where it is listed
 
-Verified 2026-12-01.
+Verified 2026-12-03.
 
 | Directory | Entry |
 |---|---|
@@ -224,8 +224,10 @@ Verified 2026-12-01.
 | [Launch MCP](https://launchmcp.co/) | [`global-database/mcp-server`](https://launchmcp.co/mcp/servers/global-database/mcp-server) |
 | [MCP Server Spot](https://www.mcpserverspot.com/) | [`global-database`](https://www.mcpserverspot.com/servers/global-database) |
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | [Data Analysis & BI](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/data-analysis--business-intelligence.md) |
+| [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [`@toolsdk-remote/global-database`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/data-platforms/global-database.json) |
+| [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | `projects.yaml`, data-platforms ([PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923)) — shows in their README after the next scheduled rebuild |
 
-Submitted, waiting on review (2026-11-26 – 2026-12-01):
+Submitted, waiting on review (2026-11-26 – 2026-12-03):
 
 | Directory | Submission |
 |---|---|
@@ -233,8 +235,6 @@ Submitted, waiting on review (2026-11-26 – 2026-12-01):
 | [awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers) (jaw9c) | [PR #2865](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/2865) |
 | [mcpHQ awesome-mcp-servers](https://mcphq.org) | [PR #1165](https://github.com/mcpHQ/awesome-mcp-servers/pull/1165) |
 | [Awesome MCP List](https://github.com/MobinX/awesome-mcp-list) | [PR #1610](https://github.com/MobinX/awesome-mcp-list/pull/1610) |
-| [Best-of MCP Servers](https://github.com/tolkonepiu/best-of-mcp-servers) | [PR #923](https://github.com/tolkonepiu/best-of-mcp-servers/pull/923) |
-| [ToolSDK MCP Registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry) | [PR #1715](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1715) |
 | [Kilo Marketplace](https://github.com/Kilo-Org/kilo-marketplace) | [PR #900](https://github.com/Kilo-Org/kilo-marketplace/pull/900) |
 | [MCP.Directory](https://mcp.directory/) | submit form, 2026-12-01 |
 | [MCPServers.org](https://mcpservers.org/) | submit form, 2026-12-01 |

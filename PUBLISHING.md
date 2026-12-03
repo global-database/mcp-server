@@ -119,7 +119,7 @@ Each row below was checked against the live site on that date, not inferred.
 | [Launch MCP](https://launchmcp.co/mcp/servers/global-database/mcp-server) | **Already listed** — found via their `/check` API on 2026-12-01; nothing submitted. |
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | **Already listed** under Data Analysis & BI (found 2026-12-01). |
 | [MCPServers.org](https://mcpservers.org/submit) | **Submitted 2026-12-01**, free queue (review within 2 weeks), Finance, remote + OAuth, registry name `com.globaldatabase/mcp`, contact office@globaldatabase.com. |
-| [LobeHub MCP](https://lobehub.com/mcp) | **Not submitted**: needs a LobeHub sign-in (GitHub/Google). |
+| [LobeHub MCP](https://lobehub.com/mcp/global-database-mcp-server) | **Listed** (found 2026-12-03): indexed from the GitHub repo without a submission, endpoint and OAuth 2.1 shown. Claiming it needs a LobeHub account; sign-up was blocked by a Cloudflare check in the automation browser. |
 | [MCP Market](https://mcpmarket.com/submit) | **Paid only for remote servers — $69** one-time. Spend decision. |
 | [ToolHive Registry](https://github.com/stacklok/toolhive-catalog) | **Not eligible**: open-source servers only; this server's implementation is proprietary. |
 | [MCP Pub](https://mcp.pub/submit/) | **Submitted 2026-12-01** — "queued for editorial review", contact office@globaldatabase.com. |

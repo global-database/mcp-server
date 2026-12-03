@@ -8,6 +8,7 @@
 <br>
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=global-database&config=eyJ0eXBlIjogImh0dHAiLCAidXJsIjogImh0dHBzOi8vbWNwLmdsb2JhbGRhdGFiYXNlLmNvbS9tY3AifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=global-database&config=%7B%22type%22%3A%20%22http%22%2C%22url%22%3A%20%22https%3A%2F%2Fmcp.globaldatabase.com%2Fmcp%22%7D)
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=global-database&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.globaldatabase.com%2Fmcp%22%7D)
 
 The [Global Database](https://globaldatabase.com/) MCP server connects Claude, ChatGPT,
 Microsoft Copilot, Cursor, VS Code, Gemini and any other [Model Context Protocol](https://modelcontextprotocol.io/)
@@ -162,6 +163,24 @@ value makes the token request fail.
 Copilot Studio does not pass the server's MCP `instructions` to the agent. After connecting,
 paste [`copilot-studio-instructions.md`](copilot-studio-instructions.md) into **Agent →
 Overview → Instructions**.
+
+</details>
+
+<details>
+<summary><strong>Kiro</strong></summary>
+
+Use the **Add to Kiro** button above, or add this to `.kiro/settings/mcp.json` (workspace) or
+`~/.kiro/settings/mcp.json` (user):
+
+```json
+{
+  "mcpServers": {
+    "global-database": {
+      "url": "https://mcp.globaldatabase.com/mcp"
+    }
+  }
+}
+```
 
 </details>
 

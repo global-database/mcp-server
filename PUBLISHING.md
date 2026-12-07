@@ -123,7 +123,7 @@ Each row below was checked against the live site on that date, not inferred.
 | [TensorBlock MCP Index](https://github.com/TensorBlock/awesome-mcp-servers) | **Already listed** under Data Analysis & BI (found 2026-12-01). |
 | [MCPServers.org](https://mcpservers.org/submit) | **Submitted 2026-12-01**, free queue (review within 2 weeks), Finance, remote + OAuth, registry name `com.globaldatabase/mcp`, contact office@globaldatabase.com. |
 | [LobeHub MCP](https://lobehub.com/mcp/global-database-mcp-server) | **Listed** (found 2026-12-03): indexed from the GitHub repo without a submission, endpoint and OAuth 2.1 shown. Claiming it needs a LobeHub account; sign-up was blocked by a Cloudflare check in the automation browser. |
-| [MCP Market](https://mcpmarket.com/submit) | **Paid only for remote servers — $69** one-time. Spend decision. |
+| [MCP Market](https://mcpmarket.com/server/global-database) | **Listed** (found 2026-12-07) without paying: the $69 remote-server submission was never made, so they indexed the repo on their own. Page title "Global Database: Company Data, Prospecting & KYB for AI Agents", links to `global-database/mcp-server`. |
 | [ToolHive Registry](https://github.com/stacklok/toolhive-catalog) | **Not eligible**: open-source servers only; this server's implementation is proprietary. |
 | [MCP Pub](https://mcp.pub/submit/) | **Submitted 2026-12-01** — "queued for editorial review", contact office@globaldatabase.com. |
 | [AgenticSkills](https://agenticskills.io/submit?type=mcp) | **Submitted 2026-12-01** — Databases & Data, contact office@globaldatabase.com; they open a review issue on their side. |
@@ -156,6 +156,7 @@ Each row below was checked against the live site on that date, not inferred.
 | Gemini: Google Connected Apps (Gemini app, AI Mode) | **Interest form sent 2026-12-01**; preview waitlist, no reply yet. |
 | [Gemini CLI extension gallery](https://geminicli.com/extensions/) | **Listed** (verified 2026-12-06): `global-database` v0.2.1 from `global-database/mcp-server`, with MCP. |
 | [a2acards.com](https://a2acards.com) (A2A) | **Listed**: [stliu/a2acards#1](https://github.com/stliu/a2acards/issues/1) closed as completed 2026-12-01; the agent card is in `registry/sources.json`, Data & Research. |
+| [A2A Registry](https://a2aregistry.org/agents/3ce7e8f2-71ee-4f23-9d0f-2b9eca180ec7) (A2A) | **Listed** (found 2026-12-07), id `3ce7e8f2-71ee-4f23-9d0f-2b9eca180ec7`: conformance passed, health check green on 2026-12-07. We never submitted it ourselves (the `/submit` form had no public endpoint), so the entry is unclaimed. |
 | [Antigravity MCP Store](https://discuss.ai.google.dev/t/mcp-store-listing-request-global-database-remote-mcp-server-oauth/208998) | Forum request still without replies (checked 2026-12-04). 2026-12-04: follow-up [posted](https://discuss.ai.google.dev/t/mcp-store-listing-request-global-database-remote-mcp-server-oauth/208998/2) — repo is now a full Antigravity plugin (MCP server + 3 skills, `agy plugin validate` passes). |
 | [AllMCPs](https://allmcps.com/mcp/global-database) claim | Not done: claiming needs an AllMCPs account (GitHub sign-in or an emailed code). |
 | Docker MCP Catalog (test access) | **Credentials form sent 2026-12-04** (OAuth + free account, no shared secret) and noted on [PR #5074](https://github.com/docker/mcp-registry/pull/5074). |

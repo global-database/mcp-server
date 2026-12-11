@@ -209,6 +209,16 @@ Or add the server to `settings.json`:
 </details>
 
 <details>
+<summary><strong>Gemini Enterprise</strong></summary>
+
+Admins can add Global Database to their Gemini Enterprise app as a ready-made **A2A agent**
+(Standard and Plus) or as an **MCP connector** (all editions). Each user signs in with their
+own Global Database account. Step-by-step guide and the agent card to paste:
+[`gemini-enterprise/`](gemini-enterprise/README.md).
+
+</details>
+
+<details>
 <summary><strong>Google Antigravity</strong></summary>
 
 This repository is an Antigravity plugin (the MCP server plus three skills). Clone it and

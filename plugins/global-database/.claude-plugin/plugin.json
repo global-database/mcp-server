@@ -1,10 +1,10 @@
 {
   "name": "global-database",
-  "displayName": "Global Database",
+  "displayName": "Global Database Company Intelligence",
   "description": "Company profiles, financials, ownership, digital insights, people search and contact enrichment, prospecting and KYB/compliance lookups against official government registries. Users sign in through a browser OAuth flow with their Global Database account — no credentials are configured in the client.",
   "version": "0.2.1",
   "author": {
-    "name": "Global Database",
+    "name": "Global Data Intelligence Limited",
     "email": "support@globaldatabase.com",
     "url": "https://globaldatabase.com/"
   },
@@ -15,7 +15,6 @@
   "termsOfServiceUrl": "https://mcp.globaldatabase.com/static/terms.html",
   "documentationUrl": "https://github.com/global-database/mcp-server/tree/main/plugins/global-database#readme",
   "keywords": ["company-data", "kyb", "compliance", "prospecting", "enrichment", "mcp"],
-  "mcpServers": "./mcp.json",
-  "skills": "./skills",
-  "icon": "./.claude-plugin/icon.png"
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
 }

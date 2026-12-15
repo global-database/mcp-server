@@ -1,7 +1,7 @@
 {
   "name": "global-database",
   "owner": {
-    "name": "Global Database",
+    "name": "Global Data Intelligence Limited",
     "email": "support@globaldatabase.com",
     "url": "https://globaldatabase.com/"
   },
@@ -10,12 +10,12 @@
   "plugins": [
     {
       "name": "global-database",
-      "displayName": "Global Database",
+      "displayName": "Global Database Company Intelligence",
       "source": "./plugins/global-database",
       "description": "Company profiles, financials, ownership, digital insights, people search and contact enrichment, prospecting and KYB/compliance lookups against official government registries.",
       "version": "0.2.1",
       "author": {
-        "name": "Global Database",
+        "name": "Global Data Intelligence Limited",
         "email": "support@globaldatabase.com",
         "url": "https://globaldatabase.com/"
       },

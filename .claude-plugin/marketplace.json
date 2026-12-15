@@ -1,7 +1,7 @@
 {
   "name": "global-database",
   "owner": {
-    "name": "Global Data Intelligence Limited",
+    "name": "GLOBAL DATA INTELLIGENCE LIMITED",
     "email": "support@globaldatabase.com",
     "url": "https://globaldatabase.com/"
   },
@@ -15,7 +15,7 @@
       "description": "Company profiles, financials, ownership, digital insights, people search and contact enrichment, prospecting and KYB/compliance lookups against official government registries.",
       "version": "0.2.1",
       "author": {
-        "name": "Global Data Intelligence Limited",
+        "name": "GLOBAL DATA INTELLIGENCE LIMITED",
         "email": "support@globaldatabase.com",
         "url": "https://globaldatabase.com/"
       },

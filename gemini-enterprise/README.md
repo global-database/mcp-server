@@ -1,13 +1,13 @@
 # Global Database in Gemini Enterprise
 
 Gemini Enterprise admins can add Global Database to their own Gemini Enterprise app today,
-without waiting for a gallery listing. There are two ways in:
+without waiting for a catalog listing. There are two ways in:
 
-| | A2A agent (recommended) | MCP connector |
+| | A2A agent | MCP connector |
 |---|---|---|
-| What users get | A ready-made **Global Database Agent** with 13 skills: KYB checks, financials, ownership, decision makers, lead lists, supplier onboarding, comparisons | The Global Database tools, used through an agent the user builds |
-| Editions | Gemini Enterprise Standard or Plus (A2A agents are a Google **Preview** feature) | Business, Standard and Plus |
-| Where the admin sets it up | Google Cloud console → Gemini Enterprise → your app → **Agents** | Gemini Enterprise web app → **Settings & help → Team → Connected apps** |
+| What users get | A ready-made **Global Database Agent** with 13 skills: KYB checks, financials, ownership, decision makers, lead lists, supplier onboarding, comparisons | The Global Database tools. In Gemini for business they work in the normal chat; in the earlier Gemini Enterprise app, through an agent the user builds |
+| Editions | Gemini Enterprise Standard or Plus (A2A agents are a Google **Preview** feature) | Gemini for business (`enterprise.gemini.google.com`); Gemini Enterprise Business, Standard and Plus |
+| Where the admin sets it up | Google Cloud console → Gemini Enterprise → your app → **Agents** | Gemini for business: `gemini.admin.google.com` → **Library → Connectors**. Earlier app: **Settings & help → Team → Connected apps** |
 | Endpoint | `https://a2a.globaldatabase.com` | `https://mcp.globaldatabase.com/mcp` |
 
 Both ways, each person signs in with their **own Global Database account** (OAuth), so every
@@ -56,7 +56,38 @@ Try:
 - *Find 10 software companies in Germany with 50 to 200 employees, with a decision maker
   and their contact details for each.*
 
-## Option B: MCP connector (all editions)
+## Option B: MCP connector in Gemini for business
+
+For teams that open Gemini at `enterprise.gemini.google.com`. The connector works in the
+normal chat: Gemini calls the Global Database tools on its own when a question needs them.
+
+1. **Admin:** open `gemini.admin.google.com` (or **Settings → Manage Gemini** in Gemini), go to
+   **Library → Connectors** and click **Add MCP Server**.
+2. **Admin:** fill in the connector:
+
+   | Field | Value |
+   |---|---|
+   | Name | Global Database |
+   | Server URL | `https://mcp.globaldatabase.com/mcp` |
+   | Authentication settings | OAuth 2.0 |
+   | Client ID / Client secret | the pair we gave you |
+   | Authorization URL | `https://mcp.globaldatabase.com/authorize` |
+   | Authorization URL Parameters | *(leave empty)* |
+   | Token URL | `https://mcp.globaldatabase.com/token` |
+   | Scopes | `openid profile email offline_access` |
+   | Enable PKCE Support | on |
+   | Use HTTP Basic Authentication | on |
+
+3. **Admin:** click **Verify** and sign in. When it shows **Verified**, click **Create**, choose
+   whether Gemini may run the tools without asking (**Allow**) or must ask each time (**Ask**),
+   and click **Save**.
+4. **Everyone:** open **Customize → Connectors**, find **Global Database**, click **Connect**
+   and sign in with your Global Database account.
+5. **Check:** in a normal chat ask *"What is the registration number, status and latest filed
+   turnover of the UK company behind tesco.com?"* The answer shows Global Database steps while
+   it runs.
+
+## Option C: MCP connector in the earlier Gemini Enterprise app
 
 1. **Admin:** in the Gemini Enterprise web app, open **Settings & help → Team → Manage team →
    Connected apps** and click **Add MCP Server**.
@@ -87,9 +118,9 @@ Try:
 
 ## Good to know
 
-- **Gallery listing.** A one-click listing in the Gemini Enterprise Agent Gallery and Google
-  Cloud Marketplace is in progress with Google. Until then, use the steps above; nothing changes
-  for users once the listing exists.
+- **Catalog listing.** A one-click listing in the Gemini connector catalog and the Agent Gallery
+  is in progress with Google. Until then, use the steps above; nothing changes for users once
+  the listing exists.
 - **Updates.** The agent is hosted and updated by Global Database. If new skills are added,
   re-paste the latest [`agent-card.json`](agent-card.json) to show them in the agent's details.
 - **"Security policy violation".** Gemini's own content filter sometimes blocks a reply that

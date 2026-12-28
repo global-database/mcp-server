@@ -9,6 +9,8 @@
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=global-database&config=eyJ0eXBlIjogImh0dHAiLCAidXJsIjogImh0dHBzOi8vbWNwLmdsb2JhbGRhdGFiYXNlLmNvbS9tY3AifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=global-database&config=%7B%22type%22%3A%20%22http%22%2C%22url%22%3A%20%22https%3A%2F%2Fmcp.globaldatabase.com%2Fmcp%22%7D)
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=global-database&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.globaldatabase.com%2Fmcp%22%7D)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-global-database-mcp-server-9c21d0e5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-global-database-mcp-server-9c21d0e5)
+
 
 The [Global Database](https://globaldatabase.com/) MCP server connects Claude, ChatGPT,
 Microsoft Copilot, Cursor, VS Code, Gemini and any other [Model Context Protocol](https://modelcontextprotocol.io/)
